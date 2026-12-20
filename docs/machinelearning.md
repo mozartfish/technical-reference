@@ -244,6 +244,7 @@ Note - this stuff is beyond my scope of understanding and changing so fast that 
 * [KTH ID2221 - Data Intensive Computing Platforms](https://id2221kth.github.io/)
 * [KTH ID2223 - Scalable Machine Learning and Deep Learning](https://id2223kth.github.io/)
 * [MIT 6.584 Distributed Systems](https://pdos.csail.mit.edu/6.824/index.html)
+
 ### Data Engineering and Feature Engineering
 * [MIT Data Centric AI](https://dcai.csail.mit.edu/)
 

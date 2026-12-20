@@ -6,9 +6,13 @@ nav_order: 0
 
 # Technical Reference
 
-Hi, I'm Pranav! I am a final year machine learning masters student at the [KTH Royal Institute of Technology](https://www.kth.se/en) and a masters thesis candidate at [KTH RPL](https://www.kth.se/rpl) and [KTH TMH](https://www.kth.se/tmh) working on my masters thesis **_Audio Disentanglement for Multi-Instrument Score-Following_(tentative title)** under the supervision of [Bob Sturm](https://www.kth.se/profile/bobs) and [Hedvig Kjellström](https://www.kth.se/profile/hedvig?l=en). 
+Hi, I'm Pranav! I am a final year machine learning masters student at the [KTH Royal Institute of Technology](https://www.kth.se/en) and a masters thesis candidate at [KTH RPL](https://www.kth.se/rpl) and [KTH TMH](https://www.kth.se/tmh) working on my masters thesis **_Breaking Conventions: Bringing Music Synchronization to Music Byeond Standard Western Metrical and Notational Conventions_** under the supervision of [Bob Sturm](https://www.kth.se/profile/bobs) and [Hedvig Kjellström](https://www.kth.se/profile/hedvig?l=en).
 
-Broadly my interests span **machine learning**, **deep learning**, **digital signals(music, image, vision)**, **music information retrieval**, **human-ai interaction**, **interpretability**, **computational creativity**, **computer science(systems)** especially their intersection in the **arts**, **science**, and **health**.  Previously I studied computer science(visualization, human-centered data computing) and piano performance at the at the [University of Utah](https://www.cs.utah.edu/) and the [Utah Scientific Computing and Imaging Institute](https://sci.utah.edu/).
+My masters thesis work focuses on the intersection of **AI**, **Bayesian Filtering**, **Music Information Retrieval (MIR)**, **Multimodal Synchronization** for music score following. 
+
+Broadly my interests are in **AI**, **Music Information Retrieval (MIR)**, **Audio Computing**, **Probabilistic Modling**, **Multimodal Sequence Alignment**, **Human-AI Interaction** with a focus on problems involving **sound**. I am particularly interested in developing methods and applications for **music**, **science** and **health**.
+
+Previously I studied computer science(visualization, human-centered data computing) and piano performance at the at the [University of Utah](https://www.cs.utah.edu/) and the [Utah Scientific Computing and Imaging Institute](https://sci.utah.edu/).
 
 
 This website originally started off as a google doc which became difficult to maintain so I decided to move it online inspired by the [UCB HCI Prelim](https://chanwutk.github.io/ucbhciprelim/) website. Most of the resources and links relate to my interests in machine learning and its applications in visual computing, Human-AI Interaction, systems (specifically for AIML) and math.<br>
@@ -25,7 +29,7 @@ Special thanks to the following people and organizations:
 
 **Engineering**: Joe Zachary, Liam Machado, [Thomas Ady](https://adyethomas.wixsite.com/thomas-ady), Sam Zachary, William Li, [James Wexler](https://research.google/people/105507/?&type=google)
 
-**Creative Technology**: [EYEO Festival](https://eyeofestival.com/),  [Kyung-Yun Choi](https://www.wowlab-research.com/), [Boston Tech Poetics](https://www.bostontechpoetics.com/),[Leslie Liu](https://liuleslie.github.io/), [Katherine Yang](https://kayserifserif.place/), [Jake Chvatal](https://jake.kitchen/)
+**Creative Technology**: [EYEO Festival](https://eyeofestival.com/),  [Kyung-Yun Choi](https://www.wowlab-research.com/), [Boston Tech Poetics](https://www.bostontechpoetics.com/),[Katherine Yang](https://kayserifserif.place/), [Jake Chvatal](https://jake.kitchen/)
 
 and lastly my friends/group project teammates for the resources, conversations, teaching, community, emails, mentorship, and late night debugging and deadline crunch sessions.<br>
 

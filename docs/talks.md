@@ -27,6 +27,9 @@ nav_order: 7
 ### Programming Languages 
 * [TypeScript Origins: The Documentary](https://youtu.be/U6s2pdxebSo?feature=shared)
 * [Python](https://youtu.be/GfH4QL4VqJ0?si=en1SZTpPi-Ilv3_P)
+* [Java](https://youtu.be/ZqGSg4b_cZA?si=-oJOBJkeeulg3lvo)
+* [C++](https://youtu.be/lI7tMxzSJ7w?si=Buc4_vSD-UckEv8D)
+* [Clojure](https://youtu.be/Y24vK_QDLFg?si=8894HXbABhbOwPNj)
 * [Chris Lattner: Compilers, LLVM, Swift, TPU, and ML Accelerators](https://youtu.be/yCd3CzGSte8?si=oC7BvqCdXlbJK-bR)
 * [Chris Lattner: The Future of Computing and Programming Languages ](https://youtu.be/nWTvXbQHwWs?si=oQL90FiVPwNrbAcS)
 * [Chris Lattner: Future of Programming and AI](https://youtu.be/pdJQ8iVTwj8?si=hgHgjnaFmujFpIhg)
@@ -48,6 +51,7 @@ nav_order: 7
 * [Strange Loop Archive](https://thestrangeloop.com)
 
 ## Life Advice 
+* [Karl Deisseroth 2026 Nobel Prize Interview](https://www.svtplay.se/video/e4z3pvx/nobel-mot-pristagarna/nobel-2026-medicinprisportrattet)
 * [2024 Dartmouth College Commencement Address by Roger Federer](https://youtu.be/pqWUuYTcG-o?feature=shared)
 * [Utah 50th Annniversary Celebration - Frontiers of Computing by Steven Parker](https://youtu.be/nXwLS5Dkbv8?feature=shared) 
 * [Audition Storytime Part 1 - Brie Larson](https://youtu.be/zE3t0gjm2tw?feature=shared)

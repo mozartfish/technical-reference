@@ -93,8 +93,8 @@ Software engineering is not dead - the mission critical and important software w
 
 - [Lumi](https://lumi.withgoogle.com/#/)
 - [NotebookLM](https://notebooklm.google.com/notebook/)
-- [Gemini](https://gemini.google.com/) - the Gems Coding Partner tool is super useful for understanding syntax, patterns and languages
-- [Claude](https://claude.ai/)
+- [Gemini](https://gemini.google.com/) - good for everything but writing code. 
+- [Claude](https://claude.ai/) - only good for writing code.
 - [Semantic Scholar](https://www.semanticscholar.org)
 - [Asta](https://asta.allen.ai/chat)
 

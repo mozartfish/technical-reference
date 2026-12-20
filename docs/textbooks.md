@@ -164,6 +164,7 @@ Variational Inference is an approximation method in Probabilistic Machine Learni
 
 ### Robotics 
 - [Python Robotics](https://github.com/atsushisakai/pythonrobotics)
+- [Introduction to Robotics and Perception](https://www.roboticsbook.org/intro.html)
 
 ### Visualization
 
