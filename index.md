@@ -10,7 +10,7 @@ Hi, I'm Pranav! I am a final year machine learning masters student at the [KTH R
 
 My masters thesis work focuses on the intersection of **AI**, **Bayesian Filtering**, **Music Information Retrieval (MIR)**, **Multimodal Synchronization** for music score following. 
 
-Broadly my interests are in **AI**, **Music Information Retrieval (MIR)**, **Audio Computing**, **Probabilistic Modling**, **Multimodal Sequence Alignment**, **Human-AI Interaction** with a focus on problems involving **sound**. I am particularly interested in developing methods and applications for **music**, **science** and **health**.
+Broadly my interests are in **AI**, **Music Information Retrieval (MIR)**, **Audio Computing**, **Probabilistic Modeling**, **Multimodal Sequence Alignment**, **Human-AI Interaction** with a focus on problems involving **sound**. I am particularly interested in developing methods and applications for **music**, **science** and **health**.
 
 Previously I studied computer science(visualization, human-centered data computing) and piano performance at the at the [University of Utah](https://www.cs.utah.edu/) and the [Utah Scientific Computing and Imaging Institute](https://sci.utah.edu/).
 
