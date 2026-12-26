@@ -78,11 +78,13 @@ These are textbooks/papers that I find really helpful and consult frequently.
 
 ## Systems - AIML, Distributed
 
+- [Introduction to Machine Learning Systems](https://mlsysbook.ai/vol1/)
+- [Scaling Machine Learning Systems](https://mlsysbook.ai/vol2/)
+- [How to Scale Your Model](https://jax-ml.github.io/scaling-book/)
 - [AI Engineering: Building Applications with Foundation Models](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)
 - [Designing Machine Learning Systems](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/)
 - [Designing Data-Intensive Applications](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/)
 - [Building Machine Learning Systems with a Feature Store](https://www.oreilly.com/library/view/building-machine-learning/9781098165222/) - KTH ID2223 Textbook
-- [How to Scale Your Model](https://jax-ml.github.io/scaling-book/)
 
 ## Machine Learning
 

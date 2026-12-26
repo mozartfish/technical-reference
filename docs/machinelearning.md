@@ -236,7 +236,9 @@ Note - this stuff is beyond my scope of understanding and changing so fast that 
 ### Computer Systems Foundations
 * [Utah CS 4400 - Computer Systems](https://my.eng.utah.edu/~cs4400/)
 
-### AI Systems Foundations 
+### AIML Systems 
+- [Introduction to Machine Learning Systems](https://mlsysbook.ai/vol1/)
+- [Scaling Machine Learning Systems](https://mlsysbook.ai/vol2/)
 * [How to Scale Your Models](https://jax-ml.github.io/scaling-book/)
 
 ### Cloud Computing, MLOps 
